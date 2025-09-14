@@ -1,5 +1,5 @@
 const express = require('express');
-const userOutes = require('./Routes/userroutes');
+const userOutes = require('./Routes/userRoutes');
 const bookRoutes = require('./Routes/bookRouter');
 const { connectDB } = require('./config/db');
 const { addBooks } = require('./Controller/bookController');
